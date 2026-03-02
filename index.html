@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Manager</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Employee Manager</h1>
+
+    <div class="form">
+
+    
+        <input type="text" id="name" placeholder="Employee Name" required>
+        <input type="number" id="salary" placeholder="Salary" required>
+        <input type="text" id="department" placeholder="Department" required>
+
+        <br>
+
+ 
+        <button onclick="addEmployee()">Add Employee</button>
+        <button onclick="deleteLast()">Delete Last (pop)</button>
+        <button onclick="deleteFirst()">Delete First (shift)</button>
+        <button onclick="showEmployees()">Show Employees</button>
+        <button onclick="averageSalary()">Average Salary</button>
+
+        <hr>
+
+    
+        <button onclick="showSalaries()">Map → Show Salaries</button>
+        <button onclick="showHighSalary()">Filter → Salary > 30000</button>
+        <button onclick="totalSalary()">Reduce → Total Salary</button>
+        <button onclick="sumAll()">Rest → Sum Salaries</button>
+
+        <hr>
+
+    
+        <button onclick="loadAPI()">Load API Employees (AJAX + Promise)</button>
+
+    </div>
+
+  
+    <div id="loading"></div>
+
+  
+    <div id="output"></div>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
